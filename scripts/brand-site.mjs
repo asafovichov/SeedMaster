@@ -30,6 +30,9 @@ const replacements = [
   ['"alternateName": "SeedForge Minecraft Seed Finder"', '"alternateName": "SeedMaster Minecraft Seed Finder"'],
 ];
 for (const [from, to] of replacements) html = html.replaceAll(from, to);
+const iconDataUrl = `data:image/png;base64,${seedmasterPngBase64}`;
+html = html.replaceAll('src="./seedmaster-icon.png"', `src="${iconDataUrl}"`);
+html = html.replaceAll('href="./seedmaster-icon.png"', `href="${iconDataUrl}"`);
 html = html.replace('<a class="ghost-link" href="https://github.com/fwsoapy/seedforge" target="_blank" rel="noreferrer noopener">GitHub</a>', '');
 const themeButtonStart = html.indexOf('<button id="theme"');
 if (themeButtonStart >= 0 && !html.includes('href="#about"')) {
