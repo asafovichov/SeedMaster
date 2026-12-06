@@ -11,7 +11,7 @@ const replacements = [
   ['src="./logo.png" alt=""', 'src="./seedmaster-icon.svg" alt="SeedMaster Minecraft seeds logo"'],
   ['<link rel="icon" href="./logo.png" type="image/png" />', '<link rel="icon" href="./seedmaster-icon.svg" type="image/svg+xml" />'],
   ['<link rel="apple-touch-icon" href="./logo.png" />', '<link rel="apple-touch-icon" href="./seedmaster-icon.png" />'],
-  ['<title>SeedForge - by fwsoapy</title>', '<title>סידים במיינקראפט | SeedMaster</title>'],
+  ['<title>SeedForge - by fwsoapy</title>', '<title>זרעים במיינקראפט | SeedMaster</title>'],
   ['content="Find Minecraft seeds with the structures and biomes you want near spawn, for Java and Bedrock. Runs entirely in your browser, powered by Cubiomes compiled to WebAssembly."', 'content="סידים במיינקראפט: מצאו סידים לפי כפרים, מבנים, ביומות ומרחקים. חיפוש חינמי ל-Java ול-Bedrock, ישירות בדפדפן."'],
   ['<link rel="canonical" href="https://fwsoapy.github.io/seedforge/" />', '<link rel="canonical" href="https://asafovichov.github.io/SeedMaster/" />'],
   ['<meta property="og:url" content="https://fwsoapy.github.io/seedforge/" />', '<meta property="og:url" content="https://asafovichov.github.io/SeedMaster/" />'],
@@ -135,17 +135,17 @@ const seoHead = `\n    <meta name="google-site-verification" content="A5QBI5Beco
     <link rel="canonical" href="https://asafovichov.github.io/SeedMaster/" />
     <meta property="og:locale" content="he_IL" />
     <meta property="og:url" content="https://asafovichov.github.io/SeedMaster/" />
-    <meta property="og:title" content="סידים במיינקראפט | Minecraft Seeds - SeedMaster" />
+    <meta property="og:title" content="זרעים במיינקראפט | SeedMaster" />
     <meta property="og:description" content="מצאו סידים למיינקראפט לפי כפרים, מבנים וביומות. חיפוש חינמי ל‑Java ול‑Bedrock." />
     <meta property="og:image" content="https://asafovichov.github.io/SeedMaster/seedmaster-social.svg" />
-    <meta property="og:image:alt" content="סידים במיינקראפט - SeedMaster" />
+    <meta property="og:image:alt" content="זרעים במיינקראפט - SeedMaster" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="סידים במיינקראפט | SeedMaster" />
+    <meta name="twitter:title" content="זרעים במיינקראפט | SeedMaster" />
     <meta name="twitter:description" content="מצאו סידים למיינקראפט לפי מבנים וביומות." />
     <meta name="twitter:image" content="https://asafovichov.github.io/SeedMaster/seedmaster-social.svg" />
 `;
 html = html.replace('</head>', seoHead + '\n</head>');
-html = html.replace(/<title>[^<]*<\/title>/, '<title>סידים במיינקראפט | SeedMaster</title>');
+html = html.replace(/<title>[^<]*<\/title>/, '<title>זרעים במיינקראפט | SeedMaster</title>');
 
 const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
 <rect width="256" height="256" rx="38" fill="#244d35"/>
@@ -162,7 +162,7 @@ const socialCard = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height=
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10251b"/><stop offset="1" stop-color="#244d35"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#9ac49b" stroke-opacity=".12" stroke-width="2"/></pattern></defs>
 <rect width="1200" height="630" fill="url(#bg)"/><rect width="1200" height="630" fill="url(#grid)"/>
 <g transform="translate(110 150)"><rect x="0" y="0" width="250" height="250" rx="35" fill="#4f8b4c"/><path d="M40 55h170v140H40z" fill="#8fbd63"/><path d="M40 55l85-38 85 38-85 42z" fill="#b5d989"/><path d="M125 97v98" stroke="#315b37" stroke-width="13"/><path d="M40 55l85 42 85-42" fill="none" stroke="#315b37" stroke-width="10"/></g>
-<text x="430" y="255" fill="#fff" font-family="Arial,sans-serif" font-size="74" font-weight="700">סידים במיינקראפט</text>
+<text x="430" y="255" fill="#fff" font-family="Arial,sans-serif" font-size="74" font-weight="700">זרעים במיינקראפט</text>
 <text x="435" y="335" fill="#c8e5c4" font-family="Arial,sans-serif" font-size="43" font-weight="600">Minecraft Seeds · SeedMaster</text>
 <text x="435" y="415" fill="#e8f3e5" font-family="Arial,sans-serif" font-size="29">חיפוש סידים לפי כפרים, מבנים וביומות</text>
 <text x="435" y="465" fill="#e8f3e5" font-family="Arial,sans-serif" font-size="26">Java ו‑Bedrock · חינמי · ישירות בדפדפן</text>
