@@ -8,9 +8,9 @@ const seedmasterPngBase64 = 'iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAEq0l
 
 const replacements = [
   ['<html lang="en">', '<html lang="he" dir="rtl">'],
-  ['src="./logo.png" alt=""', 'src="https://blockrender.dev/texture/item/wheat_seeds.png" alt="Minecraft Wheat Seeds item"'],
-  ['<link rel="icon" href="./logo.png" type="image/png" />', '<link rel="icon" href="https://blockrender.dev/texture/item/wheat_seeds.png" type="image/png" />'],
-  ['<link rel="apple-touch-icon" href="./logo.png" />', '<link rel="apple-touch-icon" href="https://blockrender.dev/texture/item/wheat_seeds.png" />'],
+  ['src="./logo.png" alt=""', 'src="https://mcasset.cloud/26.3/assets/minecraft/textures/item/wheat_seeds.png" alt="Minecraft Wheat Seeds item"'],
+  ['<link rel="icon" href="./logo.png" type="image/png" />', '<link rel="icon" href="https://mcasset.cloud/26.3/assets/minecraft/textures/item/wheat_seeds.png" type="image/png" />'],
+  ['<link rel="apple-touch-icon" href="./logo.png" />', '<link rel="apple-touch-icon" href="https://mcasset.cloud/26.3/assets/minecraft/textures/item/wheat_seeds.png" />'],
   ['<title>SeedForge - by fwsoapy</title>', '<title>זרעים במיינקראפט | SeedMaster</title>'],
   ['content="Find Minecraft seeds with the structures and biomes you want near spawn, for Java and Bedrock. Runs entirely in your browser, powered by Cubiomes compiled to WebAssembly."', 'content="סידים במיינקראפט: מצאו סידים לפי כפרים, מבנים, ביומות ומרחקים. חיפוש חינמי ל-Java ול-Bedrock, ישירות בדפדפן."'],
   ['<link rel="canonical" href="https://fwsoapy.github.io/seedforge/" />', '<link rel="canonical" href="https://asafovichov.github.io/SeedMaster/" />'],
@@ -147,7 +147,7 @@ const seoHead = `\n    <meta name="google-site-verification" content="A5QBI5Beco
 html = html.replace('</head>', seoHead + '\n</head>');
 html = html.replace(/<title>[^<]*<\/title>/, '<title>זרעים במיינקראפט | SeedMaster</title>');
 
-const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><image href="https://blockrender.dev/texture/item/wheat_seeds.png" width="16" height="16"/></svg>`;
+const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><image href="https://mcasset.cloud/26.3/assets/minecraft/textures/item/wheat_seeds.png" width="16" height="16"/></svg>`;
 await writeFile(file.replace(/index\.html$/, 'seedmaster-icon.svg'), iconSvg);
 
 const socialCard = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
