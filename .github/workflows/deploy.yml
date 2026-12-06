@@ -77,6 +77,22 @@ jobs:
           cp engine/LICENSE engine/dist/SEEDFORGE_LICENSE.txt
           cp engine/THIRD_PARTY_LICENSES.md engine/dist/THIRD_PARTY_LICENSES.md
 
+      - name: Add Google indexing files
+        run: |
+          cat > engine/dist/sitemap.xml <<'EOF'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+            <url>
+              <loc>https://asafovichov.github.io/SeedMaster/</loc>
+            </url>
+          </urlset>
+          EOF
+          cat > engine/dist/robots.txt <<'EOF'
+          User-agent: *
+          Allow: /
+          Sitemap: https://asafovichov.github.io/SeedMaster/sitemap.xml
+          EOF
+
       - name: Configure GitHub Pages
         if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v5
