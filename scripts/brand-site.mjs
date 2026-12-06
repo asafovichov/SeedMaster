@@ -128,7 +128,7 @@ if (!html.includes('src="./i18n.js"')) html = html.replace('</body>', '  <script
 else html = html.replace('<script src="./i18n.js"></script>', '<script type="module" src="./i18n.js"></script>');
 if (!html.includes('https://asafovichov.github.io/SeedMaster/')) throw new Error('SeedMaster canonical URL replacement failed.');
 
-const seoHead = `
+const seoHead = `\n    <meta name="google-site-verification" content="A5QBI5BecoC1Ee4frapF65ZR1uf_6GjfTjwefKEZ34I" />
     <meta name="description" content="סידים במיינקראפט: מצאו סידים אמיתיים לפי כפרים, מבנים, ביומות ומרחקים. חיפוש חינמי למיינקראפט Java ו‑Bedrock, ישירות בדפדפן." />
     <meta name="keywords" content="סידים במיינקראפט, Minecraft Seeds, Minecraft seed finder, סיד מיינקראפט, Java, Bedrock" />
     <meta name="robots" content="index,follow,max-image-preview:large" />
