@@ -8,9 +8,9 @@ const seedmasterPngBase64 = 'iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAEq0l
 
 const replacements = [
   ['<html lang="en">', '<html lang="he" dir="rtl">'],
-  ['src="./logo.png" alt=""', 'src="https://mcasset.cloud/26.3/assets/minecraft/textures/item/wheat_seeds.png" alt="Minecraft Wheat Seeds item"'],
-  ['<link rel="icon" href="./logo.png" type="image/png" />', '<link rel="icon" href="https://mcasset.cloud/26.3/assets/minecraft/textures/item/wheat_seeds.png" type="image/png" />'],
-  ['<link rel="apple-touch-icon" href="./logo.png" />', '<link rel="apple-touch-icon" href="https://mcasset.cloud/26.3/assets/minecraft/textures/item/wheat_seeds.png" />'],
+  ['src="./logo.png" alt=""', 'src="./seedmaster-icon.svg" alt="Minecraft Wheat Seeds item"'],
+  ['<link rel="icon" href="./logo.png" type="image/png" />', '<link rel="icon" href="./seedmaster-icon.svg" type="image/png" />'],
+  ['<link rel="apple-touch-icon" href="./logo.png" />', '<link rel="apple-touch-icon" href="./seedmaster-icon.svg" />'],
   ['<title>SeedForge - by fwsoapy</title>', '<title>זרעים במיינקראפט | SeedMaster</title>'],
   ['content="Find Minecraft seeds with the structures and biomes you want near spawn, for Java and Bedrock. Runs entirely in your browser, powered by Cubiomes compiled to WebAssembly."', 'content="סידים במיינקראפט: מצאו סידים לפי כפרים, מבנים, ביומות ומרחקים. חיפוש חינמי ל-Java ול-Bedrock, ישירות בדפדפן."'],
   ['<link rel="canonical" href="https://fwsoapy.github.io/seedforge/" />', '<link rel="canonical" href="https://asafovichov.github.io/SeedMaster/" />'],
@@ -147,7 +147,7 @@ const seoHead = `\n    <meta name="google-site-verification" content="A5QBI5Beco
 html = html.replace('</head>', seoHead + '\n</head>');
 html = html.replace(/<title>[^<]*<\/title>/, '<title>זרעים במיינקראפט | SeedMaster</title>');
 
-const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><image href="https://mcasset.cloud/26.3/assets/minecraft/textures/item/wheat_seeds.png" width="16" height="16"/></svg>`;
+const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="18" fill="#18351c"/><rect x="5" y="5" width="118" height="118" rx="15" fill="#8a5736"/><path fill="#43b51c" d="M5 5h118v43H5z"/><g fill="#b0df48"><path d="M30 20h14v14H30zM63 12h14v14H63zM88 29h14v14H88zM49 42h14v14H49z"/></g><g fill="#244d13"><path d="M44 34h14v14H44zM77 26h14v14H77zM102 43h14v14h-14zM63 56h14v14H63z"/></g></svg>`;
 await writeFile(file.replace(/index\.html$/, 'seedmaster-icon.svg'), iconSvg);
 
 const socialCard = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
