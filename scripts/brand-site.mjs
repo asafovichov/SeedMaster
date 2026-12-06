@@ -126,7 +126,7 @@ if (!html.includes('id="seedmaster-notice"')) {
 }
 if (!html.includes('src="./i18n.js"')) html = html.replace('</body>', '  <script type="module" src="./i18n.js"></script>\n</body>');
 else html = html.replace('<script src="./i18n.js"></script>', '<script type="module" src="./i18n.js"></script>');
-if (!html.includes('https://asafnovlevy-bot.github.io/SeedMaster/')) throw new Error('SeedMaster canonical URL replacement failed.');
+if (!html.includes('https://asafovichov.github.io/SeedMaster/')) throw new Error('SeedMaster canonical URL replacement failed.');
 
 const seoHead = `
     <meta name="description" content="סידים במיינקראפט: מצאו סידים אמיתיים לפי כפרים, מבנים, ביומות ומרחקים. חיפוש חינמי למיינקראפט Java ו‑Bedrock, ישירות בדפדפן." />
