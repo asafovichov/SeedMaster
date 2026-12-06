@@ -4,25 +4,13 @@ const file = process.argv[2];
 if (!file) throw new Error('Usage: node scripts/brand-site.mjs <path-to-index.html>');
 let html = await readFile(file, 'utf8');
 
-const seedmasterIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10251b"/><stop offset="1" stop-color="#244d35"/></linearGradient>
- <linearGradient id="seed" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c5f36a"/><stop offset="1" stop-color="#4a9b35"/></linearGradient>
- <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#d5f4c2" stroke-opacity=".08" stroke-width="1"/></pattern>
-</defs>
-<rect width="256" height="256" rx="42" fill="url(#bg)"/><rect width="256" height="256" rx="42" fill="url(#grid)"/>
-<path d="M43 176c0-61 38-109 85-109s85 48 85 109c0 19-15 34-34 34H77c-19 0-34-15-34-34Z" fill="#315f3b" stroke="#a6d87a" stroke-width="7"/>
-<path d="M128 61c-29 30-38 61-20 88 14 20 42 25 61 9 22-18 12-54-41-97Z" fill="url(#seed)" stroke="#e0ff9c" stroke-width="5"/>
-<path d="M127 81c-4 29 4 48 25 63" fill="none" stroke="#315f3b" stroke-width="8" stroke-linecap="round"/>
-<path d="M70 222h116" stroke="#b5e978" stroke-width="10" stroke-linecap="round"/>
-</svg>`;
-const iconDataUrl = `data:image/svg+xml,${encodeURIComponent(seedmasterIconSvg)}`;
+const iconDataUrl = "data:image/webp;base64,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";
 
 const replacements = [
   ['<html lang="en">', '<html lang="he" dir="rtl">'],
   ['src="./logo.png" alt=""', 'src="./seedmaster-icon.png" alt="Minecraft Wheat Seeds item"'],
-  ['<link rel="icon" href="./logo.png" type="image/svg+xml" />', '<link rel="icon" href="./seedmaster-icon.png" type="image/svg+xml" />'],
-  ['<link rel="icon" href="./logo.png" type="image/png" />', '<link rel="icon" href="./seedmaster-icon.png" type="image/svg+xml" />'],
+  ['<link rel="icon" href="./logo.png" type="image/webp" />', '<link rel="icon" href="./seedmaster-icon.png" type="image/webp" />'],
+  ['<link rel="icon" href="./logo.png" type="image/png" />', '<link rel="icon" href="./seedmaster-icon.png" type="image/webp" />'],
   ['<link rel="apple-touch-icon" href="./logo.png" />', '<link rel="apple-touch-icon" href="./seedmaster-icon.png" />'],
   ['<title>SeedForge - by fwsoapy</title>', '<title>זרעים במיינקראפט | SeedMaster</title>'],
   ['content="Find Minecraft seeds with the structures and biomes you want near spawn, for Java and Bedrock. Runs entirely in your browser, powered by Cubiomes compiled to WebAssembly."', 'content="סידים במיינקראפט: מצאו סידים לפי כפרים, מבנים, ביומות ומרחקים. חיפוש חינמי ל-Java ול-Bedrock, ישירות בדפדפן."'],
