@@ -8,8 +8,8 @@ const seedmasterPngBase64 = 'iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAEq0l
 
 const replacements = [
   ['<html lang="en">', '<html lang="he" dir="rtl">'],
-  ['src="./logo.png" alt=""', 'src="./seedmaster-icon.png" alt="SeedMaster logo"'],
-  ['<link rel="icon" href="./logo.png" type="image/png" />', '<link rel="icon" href="./seedmaster-icon.png" type="image/png" />'],
+  ['src="./logo.png" alt=""', 'src="./seedmaster-icon.svg" alt="SeedMaster Minecraft seeds logo"'],
+  ['<link rel="icon" href="./logo.png" type="image/png" />', '<link rel="icon" href="./seedmaster-icon.svg" type="image/svg+xml" />'],
   ['<link rel="apple-touch-icon" href="./logo.png" />', '<link rel="apple-touch-icon" href="./seedmaster-icon.png" />'],
   ['<title>SeedForge - by fwsoapy</title>', '<title>סידים במיינקראפט | SeedMaster</title>'],
   ['<h1>SeedForge</h1>', '<h1>SeedMaster</h1>'],
@@ -140,6 +140,18 @@ const seoHead = `
 `;
 html = html.replace('</head>', seoHead + '\n</head>');
 html = html.replace(/<title>[^<]*<\/title>/, '<title>סידים במיינקראפט | SeedMaster</title>');
+
+const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<rect width="256" height="256" rx="38" fill="#244d35"/>
+<path d="M30 76 128 28l98 48v124l-98 42-98-42Z" fill="#6b9d4b"/>
+<path d="m30 76 98 48 98-48-98-48Z" fill="#b5d989"/>
+<path d="M30 76v124l98 42V124Z" fill="#4f813f"/>
+<path d="M128 124v118l98-42V76Z" fill="#79ad55"/>
+<path d="m82 101 46 23 46-23" fill="none" stroke="#315b37" stroke-width="12" stroke-linecap="square"/>
+<path d="M128 124v63" stroke="#315b37" stroke-width="12"/>
+</svg>`;
+await writeFile(file.replace(/index\.html$/, 'seedmaster-icon.svg'), iconSvg);
+
 const socialCard = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10251b"/><stop offset="1" stop-color="#244d35"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#9ac49b" stroke-opacity=".12" stroke-width="2"/></pattern></defs>
 <rect width="1200" height="630" fill="url(#bg)"/><rect width="1200" height="630" fill="url(#grid)"/>
