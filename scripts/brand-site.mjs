@@ -8,9 +8,9 @@ const seedmasterPngBase64 = 'iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAEq0l
 
 const replacements = [
   ['<html lang="en">', '<html lang="he" dir="rtl">'],
-  ['src="./logo.png" alt=""', 'src="./seedmaster-icon.svg" alt="SeedMaster Minecraft seeds logo"'],
-  ['<link rel="icon" href="./logo.png" type="image/png" />', '<link rel="icon" href="./seedmaster-icon.svg" type="image/svg+xml" />'],
-  ['<link rel="apple-touch-icon" href="./logo.png" />', '<link rel="apple-touch-icon" href="./seedmaster-icon.svg" />'],
+  ['src="./logo.png" alt=""', 'src="https://blockrender.dev/texture/item/wheat_seeds.png" alt="Minecraft Wheat Seeds item"'],
+  ['<link rel="icon" href="./logo.png" type="image/png" />', '<link rel="icon" href="https://blockrender.dev/texture/item/wheat_seeds.png" type="image/png" />'],
+  ['<link rel="apple-touch-icon" href="./logo.png" />', '<link rel="apple-touch-icon" href="https://blockrender.dev/texture/item/wheat_seeds.png" />'],
   ['<title>SeedForge - by fwsoapy</title>', '<title>זרעים במיינקראפט | SeedMaster</title>'],
   ['content="Find Minecraft seeds with the structures and biomes you want near spawn, for Java and Bedrock. Runs entirely in your browser, powered by Cubiomes compiled to WebAssembly."', 'content="סידים במיינקראפט: מצאו סידים לפי כפרים, מבנים, ביומות ומרחקים. חיפוש חינמי ל-Java ול-Bedrock, ישירות בדפדפן."'],
   ['<link rel="canonical" href="https://fwsoapy.github.io/seedforge/" />', '<link rel="canonical" href="https://asafovichov.github.io/SeedMaster/" />'],
@@ -147,12 +147,7 @@ const seoHead = `\n    <meta name="google-site-verification" content="A5QBI5Beco
 html = html.replace('</head>', seoHead + '\n</head>');
 html = html.replace(/<title>[^<]*<\/title>/, '<title>זרעים במיינקראפט | SeedMaster</title>');
 
-const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
-<path fill="#879b3b" d="M5 1h2v2H5zM10 2h2v2h-2zM2 4h2v2H2zM7 4h2v2H7zM12 5h2v2h-2zM4 7h2v2H4zM9 8h2v2H9zM1 10h2v2H1zM6 11h2v2H6zM11 12h2v2h-2z"/>
-<path fill="#b3c95a" d="M5 1h1v1H5zM10 2h1v1h-1zM2 4h1v1H2zM7 4h1v1H7zM12 5h1v1h-1zM4 7h1v1H4zM9 8h1v1H9zM1 10h1v1H1zM6 11h1v1H6zM11 12h1v1h-1z"/>
-<path fill="#5c702d" d="M7 2h1v1H7zM3 6h1v1H3zM11 4h1v1h-1zM6 9h1v1H6zM13 8h1v1h-1zM3 12h1v1H3zM9 13h1v1H9z"/>
-<path fill="#d1bd70" d="M4 2h1v1H4zM9 5h1v1H9zM2 8h1v1H2zM8 10h1v1H8zM13 11h1v1h-1z"/>
-</svg>`;
+const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><image href="https://blockrender.dev/texture/item/wheat_seeds.png" width="16" height="16"/></svg>`;
 await writeFile(file.replace(/index\.html$/, 'seedmaster-icon.svg'), iconSvg);
 
 const socialCard = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
