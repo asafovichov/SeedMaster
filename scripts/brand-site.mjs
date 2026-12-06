@@ -10,7 +10,7 @@ const replacements = [
   ['<html lang="en">', '<html lang="he" dir="rtl">'],
   ['src="./logo.png" alt=""', 'src="./seedmaster-icon.svg" alt="SeedMaster Minecraft seeds logo"'],
   ['<link rel="icon" href="./logo.png" type="image/png" />', '<link rel="icon" href="./seedmaster-icon.svg" type="image/svg+xml" />'],
-  ['<link rel="apple-touch-icon" href="./logo.png" />', '<link rel="apple-touch-icon" href="./seedmaster-icon.png" />'],
+  ['<link rel="apple-touch-icon" href="./logo.png" />', '<link rel="apple-touch-icon" href="./seedmaster-icon.svg" />'],
   ['<title>SeedForge - by fwsoapy</title>', '<title>זרעים במיינקראפט | SeedMaster</title>'],
   ['content="Find Minecraft seeds with the structures and biomes you want near spawn, for Java and Bedrock. Runs entirely in your browser, powered by Cubiomes compiled to WebAssembly."', 'content="סידים במיינקראפט: מצאו סידים לפי כפרים, מבנים, ביומות ומרחקים. חיפוש חינמי ל-Java ול-Bedrock, ישירות בדפדפן."'],
   ['<link rel="canonical" href="https://fwsoapy.github.io/seedforge/" />', '<link rel="canonical" href="https://asafovichov.github.io/SeedMaster/" />'],
@@ -147,25 +147,27 @@ const seoHead = `\n    <meta name="google-site-verification" content="A5QBI5Beco
 html = html.replace('</head>', seoHead + '\n</head>');
 html = html.replace(/<title>[^<]*<\/title>/, '<title>זרעים במיינקראפט | SeedMaster</title>');
 
-const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" shape-rendering="crispEdges">
-<path d="M116 218h24v-30h-24z" fill="#6f4b25"/>
-<path d="M92 188h24v-24H92zM140 164h24v24h-24zM116 140h24v24h-24z" fill="#4f8d32"/>
-<path d="M68 164H92v24H68zM164 140h24v24h-24zM92 116h24v24H92zM140 92h24v24h-24z" fill="#79b83d"/>
-<path d="M68 140h24v24H68zM164 116h24v24h-24zM92 92h24v24H92zM140 68h24v24h-24z" fill="#a6d957"/>
-<path d="M44 140h24v24H44zM188 116h24v24h-24zM116 92h24v24h-24z" fill="#d5e96b"/>
-<path d="M68 116h24v24H68zM164 92h24v24h-24zM92 68h24v24H92z" fill="#5c9d35"/>
-<path d="M92 188h24v-24H92zM140 188h24v-24h-24z" fill="#3d752d"/>
+const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
+<path fill="#879b3b" d="M5 1h2v2H5zM10 2h2v2h-2zM2 4h2v2H2zM7 4h2v2H7zM12 5h2v2h-2zM4 7h2v2H4zM9 8h2v2H9zM1 10h2v2H1zM6 11h2v2H6zM11 12h2v2h-2z"/>
+<path fill="#b3c95a" d="M5 1h1v1H5zM10 2h1v1h-1zM2 4h1v1H2zM7 4h1v1H7zM12 5h1v1h-1zM4 7h1v1H4zM9 8h1v1H9zM1 10h1v1H1zM6 11h1v1H6zM11 12h1v1h-1z"/>
+<path fill="#5c702d" d="M7 2h1v1H7zM3 6h1v1H3zM11 4h1v1h-1zM6 9h1v1H6zM13 8h1v1h-1zM3 12h1v1H3zM9 13h1v1H9z"/>
+<path fill="#d1bd70" d="M4 2h1v1H4zM9 5h1v1H9zM2 8h1v1H2zM8 10h1v1H8zM13 11h1v1h-1z"/>
 </svg>`;
 await writeFile(file.replace(/index\.html$/, 'seedmaster-icon.svg'), iconSvg);
 
 const socialCard = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10251b"/><stop offset="1" stop-color="#244d35"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#9ac49b" stroke-opacity=".12" stroke-width="2"/></pattern></defs>
 <rect width="1200" height="630" fill="url(#bg)"/><rect width="1200" height="630" fill="url(#grid)"/>
-<g transform="translate(110 150)"><rect x="0" y="0" width="250" height="250" rx="35" fill="#4f8b4c"/><path d="M40 55h170v140H40z" fill="#8fbd63"/><path d="M40 55l85-38 85 38-85 42z" fill="#b5d989"/><path d="M125 97v98" stroke="#315b37" stroke-width="13"/><path d="M40 55l85 42 85-42" fill="none" stroke="#315b37" stroke-width="10"/></g>
-<text x="430" y="255" fill="#fff" font-family="Arial,sans-serif" font-size="74" font-weight="700">זרעים במיינקראפט</text>
-<text x="435" y="335" fill="#c8e5c4" font-family="Arial,sans-serif" font-size="43" font-weight="600">Minecraft Seeds · SeedMaster</text>
-<text x="435" y="415" fill="#e8f3e5" font-family="Arial,sans-serif" font-size="29">חיפוש סידים לפי כפרים, מבנים וביומות</text>
-<text x="435" y="465" fill="#e8f3e5" font-family="Arial,sans-serif" font-size="26">Java ו‑Bedrock · חינמי · ישירות בדפדפן</text>
+<g transform="translate(130 155) scale(15)" shape-rendering="crispEdges">
+<path fill="#879b3b" d="M5 1h2v2H5zM10 2h2v2h-2zM2 4h2v2H2zM7 4h2v2H7zM12 5h2v2h-2zM4 7h2v2H4zM9 8h2v2H9zM1 10h2v2H1zM6 11h2v2H6zM11 12h2v2h-2z"/>
+<path fill="#b3c95a" d="M5 1h1v1H5zM10 2h1v1h-1zM2 4h1v1H2zM7 4h1v1H7zM12 5h1v1h-1zM4 7h1v1H4zM9 8h1v1H9zM1 10h1v1H1zM6 11h1v1H6zM11 12h1v1h-1z"/>
+<path fill="#5c702d" d="M7 2h1v1H7zM3 6h1v1H3zM11 4h1v1h-1zM6 9h1v1H6zM13 8h1v1h-1zM3 12h1v1H3zM9 13h1v1H9z"/>
+<path fill="#d1bd70" d="M4 2h1v1H4zM9 5h1v1H9zM2 8h1v1H2zM8 10h1v1H8zM13 11h1v1h-1z"/>
+</g>
+<text x="470" y="255" fill="#fff" font-family="Arial,sans-serif" font-size="74" font-weight="700">זרעים במיינקראפט</text>
+<text x="475" y="335" fill="#c8e5c4" font-family="Arial,sans-serif" font-size="43" font-weight="600">Minecraft Seeds · SeedMaster</text>
+<text x="475" y="415" fill="#e8f3e5" font-family="Arial,sans-serif" font-size="29">חיפוש סידים לפי כפרים, מבנים וביומות</text>
+<text x="475" y="465" fill="#e8f3e5" font-family="Arial,sans-serif" font-size="26">Java ו‑Bedrock · חינמי · ישירות בדפדפן</text>
 </svg>`;
 await writeFile(file.replace(/index\.html$/, 'seedmaster-social.svg'), socialCard);
 
