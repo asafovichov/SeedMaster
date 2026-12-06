@@ -22,6 +22,7 @@ const replacements = [
   ['<html lang="en">', '<html lang="he" dir="rtl">'],
   ['src="./logo.png" alt=""', 'src="./seedmaster-icon.png" alt="Minecraft Wheat Seeds item"'],
   ['<link rel="icon" href="./logo.png" type="image/svg+xml" />', '<link rel="icon" href="./seedmaster-icon.png" type="image/svg+xml" />'],
+  ['<link rel="icon" href="./logo.png" type="image/png" />', '<link rel="icon" href="./seedmaster-icon.png" type="image/svg+xml" />'],
   ['<link rel="apple-touch-icon" href="./logo.png" />', '<link rel="apple-touch-icon" href="./seedmaster-icon.png" />'],
   ['<title>SeedForge - by fwsoapy</title>', '<title>זרעים במיינקראפט | SeedMaster</title>'],
   ['content="Find Minecraft seeds with the structures and biomes you want near spawn, for Java and Bedrock. Runs entirely in your browser, powered by Cubiomes compiled to WebAssembly."', 'content="סידים במיינקראפט: מצאו סידים לפי כפרים, מבנים, ביומות ומרחקים. חיפוש חינמי ל-Java ול-Bedrock, ישירות בדפדפן."'],
