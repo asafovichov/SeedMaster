@@ -1,6 +1,6 @@
-# SeedMaster
+# סידים במיינקראפט | SeedMaster
 
-**מחפש הסידים של Minecraft Java 26.3**
+**Minecraft Seeds Finder for Java and Bedrock**
 
 SeedMaster is a free, browser-based Minecraft seed finder built on the open-source [SeedForge](https://github.com/fwsoapy/seedforge) engine and Cubiomes/WebAssembly. Searches run locally in the visitor's browser; there is no paid backend and no seed database.
 
@@ -45,7 +45,7 @@ npm run build
 GitHub Actions checks out the pinned upstream SeedForge commit `8cb704bbde7e0de557060be06d51d8305280f11b`, builds the WebAssembly engine, runs type checks and tests, and deploys the resulting site to GitHub Pages when changes reach `main`.
 
 Live site (after a successful deployment):
-https://asafnovlevy-bot.github.io/SeedMaster/
+https://asafovichov.github.io/SeedMaster/
 
 ## Credits
 
