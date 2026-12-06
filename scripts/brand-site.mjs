@@ -8,7 +8,7 @@ const iconWebpBase64 = "UklGRtQGAABXRUJQVlA4WAoAAAAwAAAA2wAA2wAASUNDUMgBAAAAAAHI
 
 const replacements = [
   ['<html lang="en">', '<html lang="he" dir="rtl">'],
-  ['src="./logo.png" alt=""', 'src="./seedmaster-icon.png" alt="Minecraft Wheat Seeds item"'],
+  ['src="./logo.png" alt=""', 'src="./seedmaster-icon.png" alt="SeedMaster icon"'],
   ['<link rel="icon" href="./logo.png" type="image/webp" />', '<link rel="icon" href="./seedmaster-icon.png" type="image/webp" />'],
   ['<link rel="icon" href="./logo.png" type="image/png" />', '<link rel="icon" href="./seedmaster-icon.png" type="image/webp" />'],
   ['<link rel="apple-touch-icon" href="./logo.png" />', '<link rel="apple-touch-icon" href="./seedmaster-icon.png" />'],
