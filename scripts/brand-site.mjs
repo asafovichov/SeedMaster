@@ -147,14 +147,14 @@ const seoHead = `\n    <meta name="google-site-verification" content="A5QBI5Beco
 html = html.replace('</head>', seoHead + '\n</head>');
 html = html.replace(/<title>[^<]*<\/title>/, '<title>זרעים במיינקראפט | SeedMaster</title>');
 
-const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-<rect width="256" height="256" rx="38" fill="#244d35"/>
-<path d="M30 76 128 28l98 48v124l-98 42-98-42Z" fill="#6b9d4b"/>
-<path d="m30 76 98 48 98-48-98-48Z" fill="#b5d989"/>
-<path d="M30 76v124l98 42V124Z" fill="#4f813f"/>
-<path d="M128 124v118l98-42V76Z" fill="#79ad55"/>
-<path d="m82 101 46 23 46-23" fill="none" stroke="#315b37" stroke-width="12" stroke-linecap="square"/>
-<path d="M128 124v63" stroke="#315b37" stroke-width="12"/>
+const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" shape-rendering="crispEdges">
+<path d="M116 218h24v-30h-24z" fill="#6f4b25"/>
+<path d="M92 188h24v-24H92zM140 164h24v24h-24zM116 140h24v24h-24z" fill="#4f8d32"/>
+<path d="M68 164H92v24H68zM164 140h24v24h-24zM92 116h24v24H92zM140 92h24v24h-24z" fill="#79b83d"/>
+<path d="M68 140h24v24H68zM164 116h24v24h-24zM92 92h24v24H92zM140 68h24v24h-24z" fill="#a6d957"/>
+<path d="M44 140h24v24H44zM188 116h24v24h-24zM116 92h24v24h-24z" fill="#d5e96b"/>
+<path d="M68 116h24v24H68zM164 92h24v24h-24zM92 68h24v24H92z" fill="#5c9d35"/>
+<path d="M92 188h24v-24H92zM140 188h24v-24h-24z" fill="#3d752d"/>
 </svg>`;
 await writeFile(file.replace(/index\.html$/, 'seedmaster-icon.svg'), iconSvg);
 
