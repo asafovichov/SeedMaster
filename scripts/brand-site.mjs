@@ -14,7 +14,7 @@ const replacements = [
   ['<title>SeedForge - by fwsoapy</title>', '<title>סידים במיינקראפט | SeedMaster</title>'],
   ['<h1>SeedForge</h1>', '<h1>SeedMaster</h1>'],
   ['Minecraft seeds with the structures and biomes you want, near spawn.', 'Find Minecraft seeds with the structures and biomes you want.'],
-  ['https://fwsoapy.github.io/seedforge/', 'https://asafnovlevy-bot.github.io/SeedMaster/'],
+  ['https://fwsoapy.github.io/seedforge/', 'https://asafovichov.github.io/SeedMaster/'],
   ['SeedForge', 'SeedMaster'],
   ['<meta name="author" content="fwsoapy" />', '<meta name="author" content="SeedMaster contributors" />'],
   ['<meta property="og:site_name" content="SeedForge" />', '<meta property="og:site_name" content="SeedMaster" />'],
@@ -138,8 +138,8 @@ const seoHead = `
     <meta name="twitter:description" content="מצאו סידים למיינקראפט לפי מבנים וביומות." />
     <meta name="twitter:image" content="https://asafovichov.github.io/SeedMaster/seedmaster-social.svg" />
 `;
-html = html.replace('</head>', seoHead + '\\n</head>');
-html = html.replace(/<title>[^<]*<\\/title>/, '<title>סידים במיינקראפט | SeedMaster</title>');
+html = html.replace('</head>', seoHead + '\n</head>');
+html = html.replace(/<title>[^<]*<\/title>/, '<title>סידים במיינקראפט | SeedMaster</title>');
 const socialCard = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10251b"/><stop offset="1" stop-color="#244d35"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#9ac49b" stroke-opacity=".12" stroke-width="2"/></pattern></defs>
 <rect width="1200" height="630" fill="url(#bg)"/><rect width="1200" height="630" fill="url(#grid)"/>
@@ -149,7 +149,7 @@ const socialCard = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height=
 <text x="435" y="415" fill="#e8f3e5" font-family="Arial,sans-serif" font-size="29">חיפוש סידים לפי כפרים, מבנים וביומות</text>
 <text x="435" y="465" fill="#e8f3e5" font-family="Arial,sans-serif" font-size="26">Java ו‑Bedrock · חינמי · ישירות בדפדפן</text>
 </svg>`;
-await writeFile(file.replace(/index\\.html$/, 'seedmaster-social.svg'), socialCard);
+await writeFile(file.replace(/index\.html$/, 'seedmaster-social.svg'), socialCard);
 
 await writeFile(file, html);
 await writeFile(file.replace(/index\.html$/, 'seedmaster-icon.png'), Buffer.from(seedmasterPngBase64, 'base64'));
