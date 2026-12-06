@@ -181,6 +181,6 @@ const socialCard = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height=
 await writeFile(file.replace(/index\.html$/, 'seedmaster-social.svg'), socialCard);
 
 await writeFile(file, html);
-await writeFile(file.replace(/index\.html$/, 'seedmaster-icon.png'), Buffer.from(seedmasterPngBase64, 'base64'));
+// The icon is embedded directly as a self-contained SVG data URL.
 await copyFile(new URL('./i18n.js', import.meta.url), file.replace(/index\.html$/, 'i18n.js'));
 console.log('SeedMaster branding, about section, legal footer, responsive redesign, and stable five-language switching applied.');
